@@ -1,0 +1,5 @@
+,roc_auc,pr_auc,brier,top30_threshold,top30_flagged,top30_precision,top30_recall
+"M0 Logistic, enrolment data only",0.6503,0.5516,0.229,0.5419,2766.0,0.5658,0.416
+"M1 Logistic, all day-28 features",0.7374,0.6673,0.2085,0.5951,2766.0,0.6656,0.4894
+"M2 LightGBM, all day-28 features",0.742,0.6672,0.2085,0.6085,2766.0,0.6663,0.4899
+"M3 LightGBM, no protected attributes",0.7356,0.6564,0.212,0.6056,2766.0,0.6649,0.4888

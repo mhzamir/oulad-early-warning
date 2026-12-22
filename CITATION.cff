@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Student-success early warning model on the Open University Learning Analytics Dataset"
+type: software
+authors:
+  - family-names: Zamir
+    given-names: Hassan
+    affiliation: "School of Information Studies, Dominican University"
+    orcid: "https://orcid.org/0009-0009-3023-4952"
+repository-code: "https://github.com/mhzamir/oulad-early-warning"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-22

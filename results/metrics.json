@@ -1,0 +1,54 @@
+{
+  "cutoff_day": 28,
+  "n_train": 18334,
+  "n_test": 9219,
+  "train_presentations": [
+    "2013B",
+    "2013J",
+    "2014B"
+  ],
+  "test_presentation": "2014J",
+  "test_at_risk_rate": 0.40807028961926456,
+  "lightgbm_trees": {
+    "M2": 169,
+    "M3": 172
+  },
+  "models": {
+    "M0 Logistic, enrolment data only": {
+      "roc_auc": 0.6503085307518051,
+      "pr_auc": 0.5515806568106169,
+      "brier": 0.2289645852432604,
+      "top30_threshold": 0.5418508150096346,
+      "top30_flagged": 2766,
+      "top30_precision": 0.5657989877078814,
+      "top30_recall": 0.4160021265284423
+    },
+    "M1 Logistic, all day-28 features": {
+      "roc_auc": 0.7373894223233073,
+      "pr_auc": 0.6673173040417464,
+      "brier": 0.2084693401048993,
+      "top30_threshold": 0.595059854524547,
+      "top30_flagged": 2766,
+      "top30_precision": 0.6655820679681851,
+      "top30_recall": 0.4893673577884104
+    },
+    "M2 LightGBM, all day-28 features": {
+      "roc_auc": 0.7420390356503316,
+      "pr_auc": 0.667233675394675,
+      "brier": 0.20851899891336614,
+      "top30_threshold": 0.6085434972182746,
+      "top30_flagged": 2766,
+      "top30_precision": 0.6663051337671728,
+      "top30_recall": 0.4898989898989899
+    },
+    "M3 LightGBM, no protected attributes": {
+      "roc_auc": 0.73564754047813,
+      "pr_auc": 0.6563858217099999,
+      "brier": 0.2119887178093749,
+      "top30_threshold": 0.6056066763242374,
+      "top30_flagged": 2766,
+      "top30_precision": 0.6648590021691974,
+      "top30_recall": 0.48883572567783096
+    }
+  }
+}
